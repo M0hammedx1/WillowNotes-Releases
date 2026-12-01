@@ -1,11 +1,11 @@
 {
-  "version": "1.0.6",
-  "versionCode": 8,
+  "version": "1.0.7",
+  "versionCode": 9,
   "minNativeVersionCode": 6,
   "requiresReinstall": false,
   "reinstallReason": "",
-  "releaseNotes": "Added Ghost Writing mode with 4 aesthetic blur styles & folder preview privacy, fixed the update checker via public release distribution, and unified all UI chrome to English.",
-  "otaZipUrl": "https://github.com/M0hammedx1/WillowNotes-Releases/releases/download/v1.0.6/dist.zip",
-  "apkUrl": "https://github.com/M0hammedx1/WillowNotes-Releases/releases/download/v1.0.6/v1.0.6.apk",
-  "publishedAt": "2026-12-01T06:15:00Z"
+  "releaseNotes": "Fixed a visual flash in Ghost Writing mode where preceding text briefly reappeared crisp when completing a word.",
+  "otaZipUrl": "https://github.com/M0hammedx1/WillowNotes-Releases/releases/download/v1.0.7/dist.zip",
+  "apkUrl": "https://github.com/M0hammedx1/WillowNotes-Releases/releases/download/v1.0.7/v1.0.7.apk",
+  "publishedAt": "2026-12-01T06:45:00Z"
 }
