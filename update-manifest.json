@@ -1,11 +1,12 @@
 {
-  "version": "1.0.7",
-  "versionCode": 9,
-  "minNativeVersionCode": 6,
+  "version": "1.0.8",
+  "versionCode": 10,
+  "minNativeVersionCode": 10,
   "requiresReinstall": false,
   "reinstallReason": "",
-  "releaseNotes": "Fixed a visual flash in Ghost Writing mode where preceding text briefly reappeared crisp when completing a word.",
-  "otaZipUrl": "https://github.com/M0hammedx1/WillowNotes-Releases/releases/download/v1.0.7/dist.zip",
-  "apkUrl": "https://github.com/M0hammedx1/WillowNotes-Releases/releases/download/v1.0.7/v1.0.7.apk",
-  "publishedAt": "2026-12-01T06:45:00Z"
+  "releaseNotes": "Fixed OTA bundle checksum verification and resolved the Ghost Writing sentence flash.",
+  "otaZipUrl": "https://github.com/M0hammedx1/WillowNotes-Releases/releases/download/v1.0.8/dist.zip",
+  "otaZipChecksum": "79efe01b39944ce27578ae83f96bc7da43c7950ee8806900a20a5ad7e20d22e1",
+  "apkUrl": "https://github.com/M0hammedx1/WillowNotes-Releases/releases/download/v1.0.8/v1.0.8.apk",
+  "publishedAt": "2026-12-01T06:56:00Z"
 }
