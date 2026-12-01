@@ -1,0 +1,11 @@
+{
+  "version": "1.0.5",
+  "versionCode": 7,
+  "minNativeVersionCode": 6,
+  "requiresReinstall": false,
+  "reinstallReason": "",
+  "releaseNotes": "Fixed inline Matrix & Week Plan keystroke flicker, resolved stuck Backspace navigation below widgets, and enabled resilient OTA updates.",
+  "otaZipUrl": "https://github.com/M0hammedx1/WillowNotes-Releases/releases/download/v1.0.5/dist.zip",
+  "apkUrl": "https://github.com/M0hammedx1/WillowNotes-Releases/releases/download/v1.0.5/v1.0.5.apk",
+  "publishedAt": "2026-11-28T18:05:00Z"
+}
